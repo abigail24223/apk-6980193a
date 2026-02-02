@@ -1,0 +1,20 @@
+{
+    "app_name": "Dash",
+    "package_name": "com.dash.app",
+    "version": "1.0.0",
+    "version_code": 100,
+    "website_url": "https:\/\/litter.catbox.moe\/xe7lsuve5j97cb9q.html",
+    "orientation": "portrait",
+    "fullscreen": true,
+    "enable_splash": false,
+    "splash_color": "#6366f1",
+    "splash_duration": 2,
+    "offline_mode": true,
+    "back_button": true,
+    "file_downloads": true,
+    "description": "Dash is a convenient mobile gateway to a curated online resource, providing easy access to the webpage https:\/\/litter.catbox.moe\/xe7lsuve5j97cb9q.html. With Dash, you can quickly view and utilize the content of this webpage from the comfort of your Android device.",
+    "build_id": "6980193a8574d_1770002746",
+    "app_icon_path": null,
+    "splash_icon_path": null,
+    "created_at": "2026-02-02 03:25:46"
+}
